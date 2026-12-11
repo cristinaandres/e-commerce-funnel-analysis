@@ -23,4 +23,8 @@ An e-commerce company wants to understand where they are losing potential custom
 ## 🧰 Tools Used
 - Google Sheets (Data Aggregation, COUNTIFS, Visualization)
 
+
 [Live Spreadsheet](https://docs.google.com/spreadsheets/d/1O0OjyskiW6UyeT5mZXJfE-fony-Xfz6S3KHRNFfsxb4/edit?usp=sharing)
+
+## Dataset Source
+Kaggle: https://www.kaggle.com/datasets/yashch05/direct-to-consumer-e-commerce-funnel-dataset
